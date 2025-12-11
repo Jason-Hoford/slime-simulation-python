@@ -1,0 +1,7 @@
+# Core
+numpy>=1.26
+pygame>=2.5
+
+# Optional acceleration
+taichi>=1.6
+
